@@ -212,13 +212,32 @@
     label.textContent = `${done} of ${total} complete`;
   }
 
+  function saveState() {
+    const state = [...checkboxes].map(cb => cb.checked);
+    localStorage.setItem('babyproof_checklist', JSON.stringify(state));
+  }
+
+  function loadState() {
+    const saved = localStorage.getItem('babyproof_checklist');
+    if (!saved) return;
+    const state = JSON.parse(saved);
+    checkboxes.forEach((cb, i) => {
+      if (state[i]) {
+        cb.checked = true;
+        cb.closest('.item').classList.add('done');
+      }
+    });
+  }
+
   checkboxes.forEach(cb => {
     cb.addEventListener('change', () => {
       cb.closest('.item').classList.toggle('done', cb.checked);
+      saveState();
       update();
     });
   });
 
+  loadState();
   update();
 </script>
 
