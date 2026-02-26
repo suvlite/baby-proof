@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Baby-Proofing Checklist</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f0;
+      color: #333;
+      padding: 30px 20px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #e07b54;
+    }
+    header p {
+      color: #888;
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
+    .progress-bar-wrap {
+      background: #f0ddd3;
+      border-radius: 20px;
+      height: 12px;
+      margin: 16px 0 4px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      background: #e07b54;
+      border-radius: 20px;
+      transition: width 0.3s ease;
+      width: 0%;
+    }
+    .progress-label {
+      font-size: 0.85rem;
+      color: #aaa;
+      text-align: right;
+    }
+    .section {
+      background: white;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .section h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e07b54;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid #f5f0ec;
+      cursor: pointer;
+      user-select: none;
+    }
+    .item:last-child { border-bottom: none; }
+    .item input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: #e07b54;
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .item label {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .item.done label {
+      text-decoration: line-through;
+      color: #bbb;
+    }
+    .badge {
+      display: inline-block;
+      background: #fde8de;
+      color: #e07b54;
+      font-size: 0.7rem;
+      font-weight: 700;
+      border-radius: 6px;
+      padding: 2px 7px;
+      margin-left: 6px;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍼 Baby-Proofing Checklist</h1>
+  <p>2-Story Home · First 6 Months</p>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <div class="progress-label" id="progressLabel">0 of 0 complete</div>
+</header>
+
+<div class="section">
+  <h2>🚪 Stairs & Doors</h2>
+  <div class="item"><input type="checkbox"><label>Install safety gates at the <strong>top and bottom</strong> of both staircases <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Use hardware-mounted (not pressure) gates at the top of stairs</label></div>
+  <div class="item"><input type="checkbox"><label>Add doorknob covers or door pinch guards on all interior doors</label></div>
+  <div class="item"><input type="checkbox"><label>Install door stops or door holders to prevent finger pinching</label></div>
+  <div class="item"><input type="checkbox"><label>Keep doors to bathrooms, laundry rooms, and garage closed at all times</label></div>
+</div>
+
+<div class="section">
+  <h2>🪟 Windows & Balconies</h2>
+  <div class="item"><input type="checkbox"><label>Install window guards or window stops on all upper-floor windows <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Ensure window screens are secure (screens alone won't stop a fall)</label></div>
+  <div class="item"><input type="checkbox"><label>Move furniture away from windows so baby can't climb to them</label></div>
+  <div class="item"><input type="checkbox"><label>Secure any balcony doors with childproof latches</label></div>
+</div>
+
+<div class="section">
+  <h2>⚡ Electrical & Cords</h2>
+  <div class="item"><input type="checkbox"><label>Cover all unused electrical outlets with plug covers or tamper-resistant plates <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Bundle and hide power cords along walls or behind furniture</label></div>
+  <div class="item"><input type="checkbox"><label>Secure power strips out of reach or in cord organizer boxes</label></div>
+  <div class="item"><input type="checkbox"><label>Keep floor lamps away from baby's reach</label></div>
+</div>
+
+<div class="section">
+  <h2>🛋️ Furniture & Living Areas</h2>
+  <div class="item"><input type="checkbox"><label>Anchor all tall furniture (bookshelves, dressers, TVs) to walls <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Add corner and edge guards to sharp furniture corners</label></div>
+  <div class="item"><input type="checkbox"><label>Secure TV to a stand or wall-mount it</label></div>
+  <div class="item"><input type="checkbox"><label>Move breakable or hazardous items to high shelves or locked storage</label></div>
+  <div class="item"><input type="checkbox"><label>Remove or secure glass-top tables</label></div>
+  <div class="item"><input type="checkbox"><label>Ensure area rugs have non-slip pads underneath</label></div>
+</div>
+
+<div class="section">
+  <h2>🍳 Kitchen</h2>
+  <div class="item"><input type="checkbox"><label>Install cabinet locks on all lower cabinets and drawers <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Lock away cleaning products, knives, and any dangerous tools</label></div>
+  <div class="item"><input type="checkbox"><label>Use back burners when cooking and turn pot handles inward</label></div>
+  <div class="item"><input type="checkbox"><label>Install a stove knob cover set</label></div>
+  <div class="item"><input type="checkbox"><label>Keep the dishwasher closed and latched at all times</label></div>
+  <div class="item"><input type="checkbox"><label>Move plastic bags, foil, and small appliances out of lower reach</label></div>
+</div>
+
+<div class="section">
+  <h2>🛁 Bathrooms</h2>
+  <div class="item"><input type="checkbox"><label>Install toilet locks <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Set water heater to 120°F (49°C) or below to prevent scalding</label></div>
+  <div class="item"><input type="checkbox"><label>Add a non-slip bath mat inside and outside the tub</label></div>
+  <div class="item"><input type="checkbox"><label>Add a soft tub spout cover</label></div>
+  <div class="item"><input type="checkbox"><label>Lock away all medications, vitamins, and personal care products</label></div>
+  <div class="item"><input type="checkbox"><label>Never leave standing water in the tub unattended</label></div>
+</div>
+
+<div class="section">
+  <h2>🛏️ Baby's Room & Nursery</h2>
+  <div class="item"><input type="checkbox"><label>Ensure crib meets current safety standards (no drop sides, slats ≤2⅜" apart) <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Keep crib clear — no pillows, blankets, bumpers, or stuffed animals</label></div>
+  <div class="item"><input type="checkbox"><label>Place monitor cords well out of baby's reach</label></div>
+  <div class="item"><input type="checkbox"><label>Anchor dresser and bookshelf to wall</label></div>
+  <div class="item"><input type="checkbox"><label>Use a firm, fitted crib mattress</label></div>
+</div>
+
+<div class="section">
+  <h2>🔥 Fire & Carbon Monoxide Safety</h2>
+  <div class="item"><input type="checkbox"><label>Install smoke detectors on every floor and outside every sleeping area <span class="badge">Priority</span></label></div>
+  <div class="item"><input type="checkbox"><label>Install carbon monoxide detectors on every floor</label></div>
+  <div class="item"><input type="checkbox"><label>Test all detectors and replace batteries</label></div>
+  <div class="item"><input type="checkbox"><label>Keep a fire extinguisher in the kitchen</label></div>
+  <div class="item"><input type="checkbox"><label>Install fireplace gate or hearth pad if applicable</label></div>
+</div>
+
+<div class="section">
+  <h2>🌿 Misc & Hidden Hazards</h2>
+  <div class="item"><input type="checkbox"><label>Remove or relocate toxic houseplants</label></div>
+  <div class="item"><input type="checkbox"><label>Keep pet food and water bowls out of baby's reach</label></div>
+  <div class="item"><input type="checkbox"><label>Store pet medications and flea treatments in locked areas</label></div>
+  <div class="item"><input type="checkbox"><label>Ensure garage door auto-reverse sensor is working</label></div>
+  <div class="item"><input type="checkbox"><label>Keep small objects (coins, batteries, magnets) off floors and low surfaces</label></div>
+  <div class="item"><input type="checkbox"><label>Post Poison Control number on fridge: <strong>1-800-222-1222</strong> (US)</label></div>
+</div>
+
+<script>
+  const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+  const bar = document.getElementById('progressBar');
+  const label = document.getElementById('progressLabel');
+
+  function update() {
+    const total = checkboxes.length;
+    const done = [...checkboxes].filter(c => c.checked).length;
+    bar.style.width = (done / total * 100) + '%';
+    label.textContent = `${done} of ${total} complete`;
+  }
+
+  checkboxes.forEach(cb => {
+    cb.addEventListener('change', () => {
+      cb.closest('.item').classList.toggle('done', cb.checked);
+      update();
+    });
+  });
+
+  update();
+</script>
+
+</body>
+</html>
